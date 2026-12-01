@@ -292,7 +292,7 @@ dd-handle dd-handle-button .dd-item,
     border-radius: 4px;
     background: #e1efe3;
     color: #14632b;
-    font-size: 10px;
+    font-size: var(--nv-text-xs, 11px);
     font-weight: 600;
     letter-spacing: .04em;
     text-transform: uppercase;
