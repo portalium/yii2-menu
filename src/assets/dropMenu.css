@@ -280,3 +280,58 @@ dd-handle dd-handle-button .dd-item,
 .btn:disabled {
     background-color: white !important;
 }
+
+/* group rows: a heading that holds other items */
+.dd-group > .dd-handle {
+    font-weight: 600;
+}
+
+.dd-group-badge {
+    margin-left: 8px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: #e1efe3;
+    color: #14632b;
+    font-size: var(--nv-text-xs, 11px);
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+/* dark mode: rows follow the palette (docs/koyu-tema-plani.md) */
+[data-bs-theme=dark] .dd-handle,
+[data-bs-theme=dark] .dd3-content {
+    color: var(--nv-text);
+    border-color: var(--nv-border);
+    background: var(--nv-surface-muted);
+}
+
+[data-bs-theme=dark] .dd-handle:hover,
+[data-bs-theme=dark] .dd3-content:hover,
+[data-bs-theme=dark] .dd-handle-button:hover {
+    background: var(--nv-hover-bg);
+}
+
+[data-bs-theme=dark] .dd-item > button:before {
+    color: var(--nv-muted);
+}
+
+[data-bs-theme=dark] .dd-placeholder {
+    background: color-mix(in srgb, var(--nv-brand) 10%, var(--nv-surface));
+    border-color: var(--nv-line-strong);
+}
+
+[data-bs-theme=dark] .dd-empty {
+    background-color: var(--nv-surface-muted);
+    background-image: none;
+    border-color: var(--nv-line-strong);
+}
+
+[data-bs-theme=dark] .btn:disabled {
+    background-color: var(--nv-surface) !important;
+}
+
+[data-bs-theme=dark] .dd-group-badge {
+    background: color-mix(in srgb, var(--nv-brand) 18%, transparent);
+    color: var(--nv-brand);
+}
