@@ -1,7 +1,7 @@
 <?php
 
 use yii\helpers\Html;
-use portalium\widgets\DetailView;
+use portalium\theme\widgets\DetailView;
 use portalium\menu\Module;
 use portalium\theme\widgets\Panel;
 /* @var $this yii\web\View */
